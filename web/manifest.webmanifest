@@ -1,0 +1,29 @@
+{
+  "name": "Aprèn comandos Linux",
+  "short_name": "Comandos Linux",
+  "description": "La terminal de Linux explicada en castellano y en catalán, con terminal de práctica.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2b2530",
+  "theme_color": "#2b2530",
+  "icons": [
+    {
+      "src": "icona-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icona-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icona-mascara-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

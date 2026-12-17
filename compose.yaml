@@ -1,0 +1,15 @@
+# Aprèn comandos Linux: nginx que serveix la web a ESCOLTA:PORT (els tria installa.sh).
+# Opcionalment, es publica dins de Tailscale amb «tailscale serve».
+services:
+  comandos:
+    image: nginx:1.27-alpine
+    container_name: comandos
+    restart: always
+    ports:
+      - "ESCOLTA:PORT:80"
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
